@@ -1,4 +1,4 @@
-<h1>Hi , I'm Anang Dze! </h1>
+<h1>Hi , I'm Jehoshaphat Anang! </h1>
 
 I’m an entry-level IT Support and Security Analyst with hands-on experience in:
 - Helpdesk support and user-facing troubleshooting  
