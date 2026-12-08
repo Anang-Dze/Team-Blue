@@ -13,7 +13,7 @@ Certifications and training (CompTIA Security+, CompTIA A+, and Cisco) have stre
 - Security best practices and threat mitigation  
 - Effective customer support and communication 
 
-<h2>Objective</h2>
+<h2>Summary</h2>
 
 
 I’m an enthusiastic early-career IT professional eager to contribute to an organization’s security and IT operations team. I aim to apply my foundational skills and hands-on learning in:
@@ -87,8 +87,7 @@ My goal is to grow into a trusted team member who enhances system reliability, i
 
 <h2>👨‍🎓Education</h2>
 
-  - **High School Diploma**
-  - **Community College of Philadelphia - Planned Enrollement | Cybersecurity and Networking**
+  - **Community College of Philadelphia (CCP)| Cybersecurity and Networking**
 
 Focused on IT fundamentals, networking, systems administration, and security principles, complemented by CompTIA A+ and Security+, not forgetting CISCO Networking Acandamy: Computer Hardware Basics and Operating Systems Basics certifications.
 
