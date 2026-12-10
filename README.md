@@ -87,7 +87,7 @@ My goal is to grow into a trusted team member who enhances system reliability, i
 
 <h2>👨‍🎓Education</h2>
 
-  - **Community College of Philadelphia (CCP)| Cybersecurity and Networking**
+  - **Community College of Philadelphia (CCP) | Cybersecurity and Networking**
 
 Focused on IT fundamentals, networking, systems administration, and security principles, complemented by CompTIA A+ and Security+, not forgetting CISCO Networking Acandamy: Computer Hardware Basics and Operating Systems Basics certifications.
 
